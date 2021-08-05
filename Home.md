@@ -10,3 +10,26 @@ Attempting to mock The following APIs.
 * Products
 * More to follow.
 
+### Customer Microservice -- **estore-customer-service**
+
+**Endpoints Identified**
+
+* updateCustomer
+* searchCustomer
+* getSingle
+* CustomerCount
+* getAllCustomers
+* deleteCustomer
+* createCustomer
+
+### Product Microservice -- **estore-products-service**
+
+* updateProductVariant
+* updateProductImage
+* updateProduct
+
+* get Variants/Image/Product
+* get count
+* get multiple products
+
+create/delete product/variant/image
